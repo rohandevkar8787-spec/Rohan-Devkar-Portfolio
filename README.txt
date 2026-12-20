@@ -1,87 +1,76 @@
-# SHOPPERSTACK — MANUAL TESTING PROJECT
+# ROHAN DEVKAR — PORTFOLIO WEBSITE
 
-## CONTENTS
+A professional personal portfolio website showcasing my profile, education, technical skills, manual testing knowledge, projects, resume, and contact information.
 
-- README.md: Project overview and testing documentation.
-- Test-Cases/: 500+ manual test cases covering different application modules.
-- Bug-Reports/: Documented bugs and defects identified during testing.
-- Screenshots/: Screenshots and evidence of testing results.
-- Test-Summary/: Test execution summary and reports.
-- Test-Execution/: Pass, Fail, and Blocked test results.
+## 🌐 LIVE PORTFOLIO
 
-## APPLICATION UNDER TEST
+**Portfolio Website:** https://rohan-devkar-portfolio.vercel.app/
 
-ShopperStack — E-commerce Web Application
+## 📂 CONTENTS
 
-Application URL: https://www.shoppersstack.com/
+- `index.html` — Complete responsive portfolio website.
+- `assets/` — Portfolio images and other website assets.
+- `assets/rohan-devkar.webp` — Profile photograph.
+- `assets/Rohan-Devkar-Resume.pdf` — Resume linked for viewing and downloading.
 
-## TESTING SCOPE
+*File names may vary depending on the actual uploaded project files.*
 
-- User Registration & Login
-- Home Page
-- Product Listing & Details
-- Product Search & Filters
-- Wishlist
-- Shopping Cart
-- Checkout
-- Order Management
-- Logout & Navigation
+## 💻 PORTFOLIO SECTIONS
 
-## TESTING ACTIVITIES
+- Home / Welcome Page
+- About Me
+- Education
+- Technical Skills
+- Manual Testing Skills
+- Projects
+- Resume Download
+- Contact Information
+- Social Media Links
 
-- Requirement Analysis
-- Test Scenario Preparation
-- Test Case Design
-- Positive & Negative Testing
-- Manual Test Execution
-- Bug Identification & Reporting
-- Retesting
-- Regression Testing
-- Test Summary Preparation
+## 🛠️ TECHNOLOGIES USED
 
-## TOOLS USED
+- HTML5
+- CSS3
+- JavaScript
+- Responsive Web Design
+- Git & GitHub
+- Vercel
 
-- Microsoft Excel: Test Case Documentation
-- Web Browser: Application Testing
-- Git: Version Control
-- GitHub: Project Hosting & Documentation
+## 👨‍💻 ABOUT ME
 
-## HOW TO ACCESS THE PROJECT
-
-1. Open the GitHub repository.
-2. Download or clone the repository.
-3. Open the Test-Cases folder.
-4. Open the Excel files to view the test cases.
-5. Open Bug-Reports to view documented defects.
-6. Check Test-Summary for execution results.
-
-## TEST CASE SUMMARY
-
-- Planned Test Cases: 500+
-- Application: ShopperStack
-- Testing Type: Manual Testing
-- Test Documentation: Microsoft Excel
-- Repository Hosting: GitHub
-
-Actual execution results will be updated after testing.
-
-## NOTES
-
-- This project is created for practical manual testing and learning purposes.
-- Test cases cover positive and negative scenarios.
-- Actual results and defect reports will be updated after execution.
-- Only publicly accessible and authorized application functionality will be tested.
-
-## 👨‍💻 PROJECT AUTHOR
-
-**ROHAN DEVKAR**
+**Rohan Devkar**
 
 BCA Graduate | Manual Testing / QA
 
-GitHub: https://github.com/rohandevkar8787-spec
+Interested in software quality assurance, manual testing, test case design, defect reporting, and software testing methodologies.
 
-LinkedIn: https://www.linkedin.com/in/rohan-devkar-90b25929b
+## 🚀 PUBLISH WITH VERCEL
+
+1. Create or sign in to your GitHub account.
+2. Create a new repository.
+3. Upload `index.html` and the required assets folder.
+4. Sign in to [Vercel](https://vercel.com/).
+5. Select **Add New → Project**.
+6. Import your GitHub repository.
+7. Configure the project and click **Deploy**.
+8. Vercel will provide your live portfolio URL.
+
+## 🔗 IMPORTANT LINKS
+
+**Live Portfolio:** https://rohan-devkar-portfolio.vercel.app/
+
+**GitHub:** https://github.com/rohandevkar8787-spec
+
+**LinkedIn:** https://www.linkedin.com/in/rohan-devkar-90b25929b
+
+## 📝 NOTES
+
+- The portfolio is designed to present my professional profile.
+- The resume is available through the portfolio website.
+- The website is hosted on Vercel.
+- The source code is maintained on GitHub.
+- The portfolio can be updated as I gain new skills and complete projects.
 
 ---
 
-Manual Testing Project | 2026
+© 2026 Rohan Devkar | Personal Portfolio Website
