@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rohan Devkar — Manual Tester and QA Engineer portfolio. Explore testing skills, projects, training and contact details." />
+  <meta name="theme-color" content="#0b1220" />
+  <title>Rohan Devkar | Manual Tester & QA Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b1220;--panel:#111c2e;--panel2:#142238;--text:#eef4ff;--muted:#a6b4c9;--line:#263750;--accent:#42d6c4;--accent2:#70a7ff;--max:1120px}
+    *{box-sizing:border-box;scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 80% 5%,#18304a 0,transparent 35%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.container{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:20;background:#0b1220dc;backdrop-filter:blur(16px);border-bottom:1px solid #263750}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font:700 20px "Space Grotesk";letter-spacing:-.5px}.brand span{color:var(--accent)}
+    .navlinks{display:flex;align-items:center;gap:26px;color:#c2cee0;font-size:13px}.navlinks a:hover{color:var(--accent)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:9px;padding:12px 18px;font-weight:700;font-size:13px;transition:.2s}
+    .nav-cta,.btn.primary{background:var(--accent);color:#07131d}.nav-cta:hover,.btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px #42d6c433}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:8px;padding:8px 11px;font-size:20px}
+    .hero{padding:92px 0 80px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:64px;min-height:640px}
+    .eyebrow{color:var(--accent);font-size:12px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+    .eyebrow:before{content:"";width:28px;height:1px;background:var(--accent)}
+    h1,h2,h3{font-family:"Space Grotesk";line-height:1.12;letter-spacing:-1.5px}
+    h1{font-size:clamp(44px,6vw,72px);margin:20px 0 18px}h1 span{color:var(--accent)}
+    .hero p{max-width:590px;color:var(--muted);font-size:17px;margin:0 0 28px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn.outline{border:1px solid #49617d;color:var(--text)}.btn.outline:hover{border-color:var(--accent);color:var(--accent)}
+    .availability{display:inline-flex;align-items:center;gap:9px;color:#c6d4e7;font-size:12px;margin-top:32px}.dot{width:8px;height:8px;background:#48d597;border-radius:50%;box-shadow:0 0 0 5px #48d59720}
+    .portrait-wrap{position:relative;max-width:410px;margin:auto}.portrait-wrap:before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid #42d6c477;border-radius:24px}
+    .portrait{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 22%;border-radius:22px;border:1px solid #49617d;box-shadow:0 30px 80px #0008}
+    .photo-tag{position:absolute;bottom:24px;left:-30px;background:#142238;border:1px solid #35516d;border-radius:12px;padding:13px 17px;box-shadow:0 12px 35px #0007}
+    .photo-tag strong{display:block;font:600 14px "Space Grotesk"}.photo-tag small{color:var(--muted);font-size:11px}
+    section{padding:82px 0;border-top:1px solid #26375080}.section-head{margin-bottom:38px}.kicker{color:var(--accent);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+    h2{font-size:clamp(30px,4vw,43px);margin:10px 0 12px}.section-intro{color:var(--muted);max-width:650px;margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.panel{background:linear-gradient(145deg,#142238,#101a2a);border:1px solid var(--line);border-radius:16px;padding:26px}
+    .panel p{color:var(--muted);margin:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+    .fact{padding:15px;background:#0d1726;border:1px solid #263750;border-radius:10px}.fact small{display:block;color:var(--muted);font-size:11px}.fact strong{font-size:14px}
+    .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill-card h3{font-size:17px;letter-spacing:-.3px;margin:0 0 14px}.skill-card p{color:var(--muted);font-size:13px;margin:0}
+    .chips{display:flex;flex-wrap:wrap;gap:8px}.chip{font-size:11px;color:#d7e5f7;border:1px solid #354b67;background:#0d1929;border-radius:6px;padding:6px 9px}
+    .timeline{display:grid;gap:16px}.timeline-item{display:grid;grid-template-columns:190px 1fr;gap:25px;padding:24px;background:#111c2e;border:1px solid var(--line);border-radius:14px}
+    .date{color:var(--accent);font-size:12px;font-weight:700}.timeline-item h3{font-size:18px;letter-spacing:-.3px;margin:0 0 5px}.timeline-item .place{color:#b8c8dc;font-size:13px;margin-bottom:12px}.timeline-item ul{margin:0;padding-left:18px;color:var(--muted);font-size:13px}.timeline-item li{margin:5px 0}
+    .project-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.project{padding:26px;border-radius:16px;background:linear-gradient(145deg,#15243a,#101a2a);border:1px solid var(--line);display:flex;flex-direction:column;min-height:300px}
+    .project-icon{width:42px;height:42px;border-radius:11px;background:#42d6c41a;color:var(--accent);display:grid;place-items:center;font-size:20px;margin-bottom:20px}
+    .project h3{font-size:21px;letter-spacing:-.5px;margin:0 0 10px}.project p{color:var(--muted);font-size:13px;margin:0 0 18px}.project .chips{margin-top:auto}
+    .education{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.edu{padding:22px;border:1px solid var(--line);border-radius:13px;background:#111c2e}.edu h3{font-size:16px;letter-spacing:-.3px;margin:0 0 9px}.edu p{color:var(--muted);font-size:12px;margin:4px 0}
+    .certs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.cert{padding:16px 18px;background:#111c2e;border:1px solid var(--line);border-radius:10px;display:flex;gap:12px;align-items:center;font-size:13px}.check{color:var(--accent);font-size:17px}
+    .contact-box{padding:42px;border-radius:18px;border:1px solid #35516d;background:radial-gradient(circle at 90% 10%,#1a4050,transparent 40%),#111c2e;display:flex;justify-content:space-between;align-items:center;gap:25px}
+    .contact-box h2{margin-top:0}.contact-box p{color:var(--muted);max-width:540px;margin-bottom:0}
+    .contact-links{display:flex;flex-direction:column;gap:12px;min-width:230px}.contact-links a{font-size:13px;color:#dce8f7}.contact-links a:hover{color:var(--accent)}
+    footer{padding:28px 0;color:#8293aa;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:850px){.hero{grid-template-columns:1fr .8fr;gap:30px}.navlinks{gap:14px}.skill-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:650px){.container{width:min(100% - 30px,var(--max))}nav{height:66px}.menu{display:block}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;background:#0b1220;border-bottom:1px solid var(--line);padding:18px 22px;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.nav-cta{display:none}
+      .hero{padding:62px 0 55px;grid-template-columns:1fr;gap:45px}.hero-copy{order:1}.portrait-wrap{width:min(78%,330px);order:0}.hero p{font-size:15px}section{padding:62px 0}.about-grid,.project-grid{grid-template-columns:1fr}.skill-grid{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:8px}.education{grid-template-columns:1fr}.certs{grid-template-columns:1fr}.contact-box{padding:27px;display:block}.contact-links{margin-top:25px}.photo-tag{left:-15px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <a class="brand" href="#home">ROHAN<span>.</span></a>
+      <button class="menu" id="menuBtn" aria-label="Open navigation">☰</button>
+      <div class="navlinks" id="navlinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Training</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="assets/Rohan-Devkar-Resume.pdf" download>Download Resume ↗</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="container hero" id="home">
+    <div class="hero-copy">
+      <div class="eyebrow">Manual Tester · QA Engineer</div>
+      <h1>Hi, I'm Rohan<br><span>Devkar.</span></h1>
+      <p>I’m a detail-oriented BCA graduate focused on software quality. I enjoy exploring applications, writing clear test cases, finding defects and validating data with SQL.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#projects">Explore My Work ↗</a>
+        <a class="btn outline" href="assets/Rohan-Devkar-Resume.pdf" download>Download CV ↓</a>
+      </div>
+      <div class="availability"><span class="dot"></span> Open to entry-level Manual Testing / QA opportunities</div>
+    </div>
+    <div class="portrait-wrap">
+      <img class="portrait" src="assets/rohan-devkar.webp" alt="Portrait of Rohan Devkar" />
+      <div class="photo-tag"><strong>Rohan Devkar</strong><small>Manual Tester | QA Engineer</small></div>
+    </div>
+  </div>
+
+  <section id="about"><div class="container">
+    <div class="section-head"><div class="kicker">01 / About me</div><h2>Quality is in the details.</h2><p class="section-intro">My goal is to help deliver reliable, user-friendly software through structured testing and careful validation.</p></div>
+    <div class="about-grid">
+      <div class="panel"><p>I have a Bachelor of Computer Applications degree and practical training in Manual Testing and SQL. I’m familiar with the software testing life cycle, preparing test scenarios and test cases, executing functional and regression tests, and documenting defects with clear expected and actual results. I’m continuing to strengthen my testing and technical skills.</p></div>
+      <div class="panel"><div class="facts">
+        <div class="fact"><small>Based in</small><strong>Pune, Maharashtra</strong></div>
+        <div class="fact"><small>Education</small><strong>BCA Graduate</strong></div>
+        <div class="fact"><small>Training</small><strong>QSpiders, Pune</strong></div>
+        <div class="fact"><small>Focus</small><strong>Manual Testing & SQL</strong></div>
+      </div></div>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="container">
+    <div class="section-head"><div class="kicker">02 / Technical toolkit</div><h2>Skills & technologies</h2><p class="section-intro">A foundation in software testing, database validation and supporting tools.</p></div>
+    <div class="skill-grid">
+      <div class="panel skill-card"><h3>Software Testing</h3><div class="chips"><span class="chip">Manual Testing</span><span class="chip">Functional</span><span class="chip">Smoke</span><span class="chip">Regression</span><span class="chip">Sanity</span><span class="chip">Retesting</span><span class="chip">Integration</span><span class="chip">System</span><span class="chip">Exploratory</span><span class="chip">Ad hoc</span><span class="chip">Positive / Negative</span></div></div>
+      <div class="panel skill-card"><h3>Testing Fundamentals</h3><div class="chips"><span class="chip">SDLC</span><span class="chip">STLC</span><span class="chip">Test Scenarios</span><span class="chip">Test Cases</span><span class="chip">Defect Life Cycle</span><span class="chip">Bug Reporting</span><span class="chip">Severity & Priority</span><span class="chip">Verification</span><span class="chip">Validation</span></div></div>
+      <div class="panel skill-card"><h3>SQL & Database</h3><div class="chips"><span class="chip">Oracle SQL</span><span class="chip">MySQL</span><span class="chip">Joins</span><span class="chip">Subqueries</span><span class="chip">CRUD</span><span class="chip">DDL / DML</span><span class="chip">DCL / TCL</span><span class="chip">Constraints</span><span class="chip">Data Integrity</span></div></div>
+      <div class="panel skill-card"><h3>Tools</h3><div class="chips"><span class="chip">Jira</span><span class="chip">MySQL Workbench</span><span class="chip">VS Code</span><span class="chip">MS Excel</span><span class="chip">Git</span><span class="chip">GitHub</span></div></div>
+      <div class="panel skill-card"><h3>Programming & Office</h3><div class="chips"><span class="chip">Core Python</span><span class="chip">OOP</span><span class="chip">VLOOKUP</span><span class="chip">XLOOKUP</span><span class="chip">Pivot Tables</span><span class="chip">Excel Charts</span><span class="chip">MS Word</span><span class="chip">PowerPoint</span></div></div>
+      <div class="panel skill-card"><h3>Professional Skills</h3><div class="chips"><span class="chip">Analytical Thinking</span><span class="chip">Attention to Detail</span><span class="chip">Problem-Solving</span><span class="chip">Communication</span><span class="chip">Teamwork</span><span class="chip">Adaptability</span><span class="chip">Quick Learning</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="experience"><div class="container">
+    <div class="section-head"><div class="kicker">03 / Training</div><h2>Learning by doing.</h2><p class="section-intro">Hands-on practice in testing concepts, test documentation and database queries.</p></div>
+    <div class="timeline"><div class="timeline-item">
+      <div class="date">DEC 2025 — PRESENT</div>
+      <div><h3>Manual Testing and SQL Trainee</h3><div class="place">QSpiders · Hadapsar, Pune</div>
+        <ul><li>Learning software testing fundamentals, including SDLC, STLC and testing methodologies.</li><li>Preparing test scenarios and test cases based on application requirements.</li><li>Practicing functional, regression, smoke, sanity and retesting activities.</li><li>Practicing defect identification and reporting, and understanding the defect life cycle.</li><li>Writing SQL queries using SELECT, INSERT, UPDATE, DELETE, joins, subqueries and aggregate functions.</li><li>Validating database records and checking data accuracy using SQL.</li></ul>
+      </div>
+    </div></div>
+  </div></section>
+
+  <section id="projects"><div class="container">
+    <div class="section-head"><div class="kicker">04 / Selected projects</div><h2>Testing in practice.</h2><p class="section-intro">Manual testing practice across web application workflows, input validation and usability.</p></div>
+    <div class="project-grid">
+      <article class="project"><div class="project-icon">▤</div><h3>Online Notes Sharing System</h3><p><strong>Manual Testing Practice</strong><br>Performed manual testing of registration, login, authentication and notes management workflows. Tested upload, view, download, update and delete features for PDF, DOCX, PPT and image files. Checked mandatory fields, invalid inputs, credentials and error messages using positive and negative testing. Recorded defects with expected and actual results.</p><div class="chips"><span class="chip">Functional Testing</span><span class="chip">Positive / Negative</span><span class="chip">Test Cases</span><span class="chip">Defect Reporting</span></div></article>
+      <article class="project"><div class="project-icon">⌕</div><h3>ShoppersStack Application</h3><p><strong>Manual Testing Practice</strong><br>Prepared test scenarios and test cases for login, registration, search and other application features. Checked mandatory-field validation, error messages and invalid-input handling. Practiced smoke, integration, system and ad-hoc testing, documenting test steps, test data, expected results, actual results and execution status.</p><div class="chips"><span class="chip">Smoke Testing</span><span class="chip">Integration</span><span class="chip">System Testing</span><span class="chip">Ad-hoc Testing</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="education"><div class="container">
+    <div class="section-head"><div class="kicker">05 / Education</div><h2>Academic background</h2></div>
+    <div class="education">
+      <div class="edu"><h3>Bachelor of Computer Applications (BCA)</h3><p>2023 — 2026</p><p>Savitribai Phule Pune University, Pune</p><p><strong>CGPA: 6.63</strong></p></div>
+      <div class="edu"><h3>Higher Secondary Certificate (HSC)</h3><p>2022 — 2023</p><p>MSBSHSE</p><p><strong>61.33%</strong></p></div>
+      <div class="edu"><h3>Secondary School Certificate (SSC)</h3><p>2020 — 2021</p><p>MSBSHSE</p><p><strong>62.00%</strong></p></div>
+    </div>
+    <div class="section-head" style="margin:42px 0 18px"><div class="kicker">Certifications</div><h2 style="font-size:27px">Training completed</h2></div>
+    <div class="certs"><div class="cert"><span class="check">✓</span> Manual Testing Training — QSpiders, Pune</div><div class="cert"><span class="check">✓</span> Python Training — QSpiders, Pune</div><div class="cert"><span class="check">✓</span> SQL Training — QSpiders, Pune</div><div class="cert"><span class="check">✓</span> Advanced Excel Training — QSpiders, Pune</div></div>
+  </div></section>
+
+  <section id="contact"><div class="container">
+    <div class="contact-box"><div><div class="kicker">06 / Get in touch</div><h2>Let's make software<br>more reliable.</h2><p>I’m looking for an entry-level Manual Tester or QA Engineer opportunity. If you’re hiring or would like to connect, feel free to reach out.</p></div>
+      <div class="contact-links"><a href="mailto:rohandevkar8787@gmail.com">✉ &nbsp; rohandevkar8787@gmail.com</a><a href="tel:+918767549087">☎ &nbsp; +91 87675 49087</a><span>⌖ &nbsp; Pune, Maharashtra, India</span><a href="assets/Rohan-Devkar-Resume.pdf" download>↓ &nbsp; Download my resume</a></div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="container footer-inner"><span>© <span id="year"></span> Rohan Devkar. All rights reserved.</span><span>Designed with care · Manual Tester / QA Engineer</span></div></footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn'), navlinks=document.getElementById('navlinks');
+  menuBtn.addEventListener('click',()=>navlinks.classList.toggle('open'));
+  navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navlinks.classList.remove('open')));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
